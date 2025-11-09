@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\infrastructure\\identity\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\infrastructure\\identity\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\queries\\getdocumentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\queries\\getdocumentdetailsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\queries\\downloaddocumentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\queries\\downloaddocumentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\handlers\\updatedocumentmetadatahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\handlers\\updatedocumentmetadatahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\handlers\\getdocumentdetailshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\handlers\\getdocumentdetailshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\handlers\\getaccessibledocumentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\handlers\\getaccessibledocumentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\handlers\\downloaddocumenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\handlers\\downloaddocumenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\commands\\uploaddocumentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\commands\\uploaddocumentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\commands\\updatedocumentmetadatacommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\commands\\updatedocumentmetadatacommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\authentication\\queries\\mequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\authentication\\queries\\mequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\authentication\\handlers\\mehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\authentication\\handlers\\mehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\authentication\\handlers\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\authentication\\handlers\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\application\\documents\\handlers\\uploaddocumenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\application\\documents\\handlers\\uploaddocumenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|c:\\users\\thinkpad\\documents\\wilmar\\personal\\pruebas tecnicas\\arionkoder\\documentmanagement\\documentmanagement\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEB5021-4967-4C99-ADD5-25C6C3D5C808}|DocumentManagement\\DocumentManagement.csproj|solutionrelative:documentmanagement\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Infrastructure\\Identity\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Infrastructure\\Identity\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Infrastructure\\Identity\\CurrentUser.cs",
+              "RelativeToolTip": "DocumentManagement\\Infrastructure\\Identity\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:50.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetDocumentDetailsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Queries\\GetDocumentDetailsQuery.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Queries\\GetDocumentDetailsQuery.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Queries\\GetDocumentDetailsQuery.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Queries\\GetDocumentDetailsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:45.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DownloadDocumentQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Queries\\DownloadDocumentQuery.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Queries\\DownloadDocumentQuery.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Queries\\DownloadDocumentQuery.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Queries\\DownloadDocumentQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:41.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetDocumentDetailsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\GetDocumentDetailsHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Handlers\\GetDocumentDetailsHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\GetDocumentDetailsHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Handlers\\GetDocumentDetailsHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:32.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UploadDocumentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Commands\\UploadDocumentCommand.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Commands\\UploadDocumentCommand.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Commands\\UploadDocumentCommand.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Commands\\UploadDocumentCommand.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:20.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateDocumentMetadataCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Commands\\UpdateDocumentMetadataCommand.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Commands\\UpdateDocumentMetadataCommand.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Commands\\UpdateDocumentMetadataCommand.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Commands\\UpdateDocumentMetadataCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:16.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MeQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Queries\\MeQuery.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Authentication\\Queries\\MeQuery.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Queries\\MeQuery.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Authentication\\Queries\\MeQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:12.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DownloadDocumentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\DownloadDocumentHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Handlers\\DownloadDocumentHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\DownloadDocumentHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Handlers\\DownloadDocumentHandler.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:50:38.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateDocumentMetadataHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\UpdateDocumentMetadataHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Handlers\\UpdateDocumentMetadataHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\UpdateDocumentMetadataHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Handlers\\UpdateDocumentMetadataHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:12:00.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MeHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Handlers\\MeHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Authentication\\Handlers\\MeHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Handlers\\MeHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Authentication\\Handlers\\MeHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:07.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetAccessibleDocumentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\GetAccessibleDocumentsHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Handlers\\GetAccessibleDocumentsHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\GetAccessibleDocumentsHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Handlers\\GetAccessibleDocumentsHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:56:58.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Handlers\\LoginHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Authentication\\Handlers\\LoginHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Authentication\\Handlers\\LoginHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Authentication\\Handlers\\LoginHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:08:00.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthorizationController.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Controllers\\AuthorizationController.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Controllers\\AuthorizationController.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Controllers\\AuthorizationController.cs",
+              "RelativeToolTip": "DocumentManagement\\Controllers\\AuthorizationController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:57:50.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Program.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Program.cs",
+              "RelativeToolTip": "DocumentManagement\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwHIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:57:52.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "DocumentManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\appsettings.json",
+              "RelativeToolTip": "DocumentManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T18:58:16.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UploadDocumentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\UploadDocumentHandler.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Application\\Documents\\Handlers\\UploadDocumentHandler.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Application\\Documents\\Handlers\\UploadDocumentHandler.cs",
+              "RelativeToolTip": "DocumentManagement\\Application\\Documents\\Handlers\\UploadDocumentHandler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:41:11.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Controllers\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Controllers\\DocumentsController.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Wilmar\\Personal\\Pruebas tecnicas\\ArionKoder\\DocumentManagement\\DocumentManagement\\Controllers\\DocumentsController.cs",
+              "RelativeToolTip": "DocumentManagement\\Controllers\\DocumentsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowBUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T16:23:23.784Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
