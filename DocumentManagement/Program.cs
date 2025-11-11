@@ -8,6 +8,7 @@ using DocumentManagement.Infrastructure;
 using DocumentManagement.Infrastructure.Authentication;
 using DocumentManagement.Infrastructure.Identity;
 using DocumentManagement.Infrastructure.Repository;
+using DocumentManagement.Infrastructure.Services;
 using DocumentManagement.Infrastructure.Storage;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
@@ -25,6 +26,7 @@ builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 builder.Services.AddScoped<ICurrentUser, CurrentUser>();
 builder.Services.AddScoped<IDocumentStorageService, DocumentStorageService>();
 builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+builder.Services.AddScoped<IDocumentAccessService, DocumentAccessService>();
 
 builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(LoginHandler).Assembly));
 

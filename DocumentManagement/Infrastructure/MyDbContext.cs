@@ -88,7 +88,8 @@ namespace DocumentManagement.Infrastructure
 
                 e.Property(x => x.UserId).HasMaxLength(128).IsRequired();
                 e.Property(x => x.CreatedBy).HasMaxLength(128).IsRequired();
-                e.Property(x => x.CreatedAt).HasColumnType("datetime2(3)");
+                e.Property(x => x.CreatedAt).HasColumnType("datetime2(3)")
+                                            .HasDefaultValueSql("SYSUTCDATETIME()"); ;
                 e.Property(x => x.ExpiresAt).HasColumnType("datetime2(3)");
 
 
@@ -105,6 +106,7 @@ namespace DocumentManagement.Infrastructure
 
                 e.HasIndex(x => new { x.DocumentId, x.UserId })
                  .IsUnique()
+                 .HasFilter("[ExpiresAt] IS NULL")
                  .HasDatabaseName("UX_DocumentShares_Doc_User");
 
                 e.HasIndex(x => x.UserId).HasDatabaseName("IX_DocumentShares_UserId");

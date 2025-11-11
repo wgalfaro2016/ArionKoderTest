@@ -3,7 +3,6 @@ using DocumentManagement.Application.Documents.Dtos;
 using DocumentManagement.Application.Documents.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DocumentManagement.Controllers
@@ -34,15 +33,27 @@ namespace DocumentManagement.Controllers
             return Ok(dto);
         }
 
-        [HttpPut("{id:int}"), Authorize]
+        [HttpPut("{id}"), Authorize]
         public async Task<ActionResult<DocumentDto>> Edit([FromRoute] int id, [FromBody] UpdateDocumentMetadataCommand body, CancellationToken ct) {
             var dto = await _mediator.Send(body with { DocumentId = id }, ct);
             return Ok(dto);
         }
 
-        [HttpDelete("{id:int}"), Authorize]
+        [HttpDelete("{id}"), Authorize]
         public async Task<IActionResult> Delete([FromRoute] int id, CancellationToken ct) {
             await _mediator.Send(new DeleteDocumentCommand(id), ct);
+            return NoContent();
+        }
+
+        [HttpPost("share"), Authorize]
+        public async Task<IActionResult> Share([FromBody] ShareDocumentCommand body, CancellationToken ct) {
+            await _mediator.Send(new ShareDocumentCommand(body.DocumentId, body.UserId, body.AccessLevel, body.ExpiresAtUtc), ct);
+            return NoContent();
+        }
+
+        [HttpPost("unshare"), Authorize]
+        public async Task<IActionResult> Unshare([FromBody] RevokeShareCommand body, CancellationToken ct) {
+            await _mediator.Send(new RevokeShareCommand(body.DocumentId, body.UserId), ct);
             return NoContent();
         }
     }

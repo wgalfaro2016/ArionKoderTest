@@ -27,7 +27,7 @@ namespace DocumentManagement.Domain.Entities
             CreatedAt = DateTime.UtcNow;
         }
 
-        public void ChangeLevel(AccessLevel newLevel) => AccessLevel = newLevel;
-        public void UpdateExpiration(DateTime? newExpiresUtc) => ExpiresAt = newExpiresUtc;
+        public void RevokeNow() => ExpiresAt = DateTime.UtcNow;
+        public bool IsActiveAt(DateTime utcNow) => !ExpiresAt.HasValue || ExpiresAt > utcNow;
     }
 }
