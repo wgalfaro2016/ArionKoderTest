@@ -9,7 +9,9 @@ using Microsoft.AspNetCore.Mvc;
 namespace DocumentManagement.Controllers
 {
     [ApiController]
-    [Route("documents")]
+    [ApiVersion("1.0")]
+    [Route("api/v{version:apiVersion}/[controller]")]
+    [Produces("application/json")]
     public class DocumentsController : ControllerBase
     {
         private readonly IMediator _mediator;
@@ -17,6 +19,10 @@ namespace DocumentManagement.Controllers
 
 
         [HttpPost, DisableRequestSizeLimit, Authorize]
+        [ProducesResponseType(typeof(DocumentDto), StatusCodes.Status201Created)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<ActionResult<DocumentDto>> Upload(
             [FromForm] UploadDocumentCommand cmd,
             CancellationToken ct) {
@@ -25,6 +31,8 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpGet, Authorize]
+        [ProducesResponseType(typeof(IReadOnlyList<DocumentListItemDto>), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
         public async Task<ActionResult<IReadOnlyList<DocumentListItemDto>>> List(
             [FromQuery] string? tag,
             CancellationToken ct) {
@@ -33,6 +41,9 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpGet("{id}"), Authorize]
+        [ProducesResponseType(typeof(DocumentDto), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
         public async Task<ActionResult<DocumentDto>> Details(
             [FromRoute] int id,
             CancellationToken ct) {
@@ -41,6 +52,11 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpPut("{id}"), Authorize]
+        [ProducesResponseType(typeof(DocumentDto), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<ActionResult<DocumentDto>> Edit(
             [FromRoute] int id,
             [FromBody] UpdateDocumentMetadataCommand body,
@@ -50,6 +66,9 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpDelete("{id}"), Authorize]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
         public async Task<IActionResult> Delete(
             [FromRoute] int id,
             CancellationToken ct) {
@@ -58,6 +77,9 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpGet("search"), Authorize]
+        [ProducesResponseType(typeof(PagedResult<DocumentListItemDto>), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
         public async Task<ActionResult<PagedResult<DocumentListItemDto>>> Search(
             [FromQuery] string query,
             [FromQuery] int page = 1,
@@ -70,6 +92,12 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpPost("share"), Authorize]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<IActionResult> Share(
             [FromBody] ShareDocumentCommand body,
             CancellationToken ct) {
@@ -78,6 +106,11 @@ namespace DocumentManagement.Controllers
         }
 
         [HttpPost("unshare"), Authorize]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status403Forbidden)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
         public async Task<IActionResult> Unshare(
             [FromBody] RevokeShareCommand body,
             CancellationToken ct) {
