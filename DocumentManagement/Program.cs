@@ -168,12 +168,13 @@ if (app.Environment.IsDevelopment()) {
 }
 
 app.UseHttpsRedirection();
+app.UseHsts();
 app.UseCors(CorsPolicyName);
 app.UseRateLimiter();     
 
 app.UseAuthentication();
 app.UseAuthorization();
-
+app.MapFallbackToFile("index.html");
 app.MapControllers().RequireRateLimiting("PerUserPolicy");
 
 app.Run();
