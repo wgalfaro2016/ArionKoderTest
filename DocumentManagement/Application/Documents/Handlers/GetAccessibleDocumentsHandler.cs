@@ -18,32 +18,40 @@ namespace DocumentManagement.Application.Documents.Handlers
 
         public async Task<IReadOnlyList<DocumentListItemDto>> Handle(GetAccessibleDocumentsQuery r, CancellationToken ct) {
             var me = _current.UserId!;
-            var q = _uow.Repository<Document>().Query();
+            var docs = _uow.Repository<Document>().Query();
+            var shares = _uow.Repository<DocumentShare>().Query();
 
+            
+            var publicIds = docs.Where(d => d.AccessType == AccessType.Public).Select(d => d.DocumentId);
+            var ownedIds = docs.Where(d => d.UploadedBy == me).Select(d => d.DocumentId);
+            var sharedIds = shares.Where(s => s.UserId == me && (s.ExpiresAt == null || s.ExpiresAt > DateTime.UtcNow))
+                                  .Select(s => s.DocumentId);
 
-            var qPublic = q.Where(d => d.AccessType == AccessType.Public);
+            var ids = await publicIds.Concat(ownedIds).Concat(sharedIds).Distinct().ToListAsync(ct);
+            if (ids.Count == 0) return Array.Empty<DocumentListItemDto>();
 
-            var qOwned = q.Where(d => d.UploadedBy == me);
+            
+            IQueryable<Document> all = _uow.Repository<Document>().Query()
+            .Where(d => ids.Contains(d.DocumentId))
+            .Include(d => d.Tags)
+            .ThenInclude(dt => dt.Tag);
 
-   
-            var qShared = from d in q
-                          join s in _uow.Repository<DocumentShare>().Query() on d.DocumentId equals s.DocumentId
-                          where s.UserId == me && (s.ExpiresAt == null || s.ExpiresAt > DateTime.UtcNow)
-                          select d;
+            if (!string.IsNullOrWhiteSpace(r.Tag)) {
+                all = all.Where(d => d.Tags.Any(t => t.Tag != null && t.Tag.TagName == r.Tag));
+            }
 
-            var all = qPublic.Union(qOwned).Union(qShared);
-
-            if (!string.IsNullOrWhiteSpace(r.Tag))
-                all = all.Where(d => d.Tags.Any(t => t.Tag!.TagName == r.Tag));
-
-            return await all
-                .OrderByDescending(d => d.CreatedDate).ThenByDescending(d => d.DocumentId)
+            var result = await all
+                .OrderByDescending(d => d.CreatedDate)
+                .ThenByDescending(d => d.DocumentId)
                 .Select(d => new DocumentListItemDto(
                     d.DocumentId, d.Title, d.Description, d.AccessType.ToString(),
                     d.FileName, d.SizeBytes, d.ContentType, d.UploadedBy,
                     d.CreatedDate, d.LastModifiedDate,
-                    d.Tags.Select(t => t.Tag!.TagName).ToArray()))
+                    d.Tags.Where(t => t.Tag != null).Select(t => t.Tag.TagName).ToArray()))
                 .ToListAsync(ct);
+
+            return result;
         }
+
     }
 }

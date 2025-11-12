@@ -40,6 +40,33 @@ namespace DocumentManagement.Controllers
             return Ok(items);
         }
 
+        [HttpGet("{id:int}/download"), Authorize]
+        [Produces("application/octet-stream")]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        public async Task<IActionResult> Download(
+                                                  [FromRoute] int id,
+                                                  [FromQuery] bool inline = false,
+                                                  CancellationToken ct = default) {
+       
+            var result = await _mediator.Send(new DownloadDocumentQuery(id), ct);
+
+            
+            var fileName = result.FileName ?? $"document-{id}";
+            var contentType = string.IsNullOrWhiteSpace(result.ContentType)
+                ? "application/octet-stream"
+                : result.ContentType;
+
+            if (inline) {
+
+                Response.Headers.ContentDisposition = $"inline; filename=\"{fileName}\"";
+                return File(result.Stream, contentType, enableRangeProcessing: true);
+            }
+
+            return File(result.Stream, contentType, fileName, enableRangeProcessing: true);
+        }
+
         [HttpGet("{id}"), Authorize]
         [ProducesResponseType(typeof(DocumentDto), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
@@ -51,17 +78,16 @@ namespace DocumentManagement.Controllers
             return Ok(dto);
         }
 
-        [HttpPut("{id}"), Authorize]
+        [HttpPut, Authorize]
         [ProducesResponseType(typeof(DocumentDto), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status409Conflict)]
         public async Task<ActionResult<DocumentDto>> Edit(
-            [FromRoute] int id,
             [FromBody] UpdateDocumentMetadataCommand body,
             CancellationToken ct) {
-            var dto = await _mediator.Send(body with { DocumentId = id }, ct);
+            var dto = await _mediator.Send(body , ct);
             return Ok(dto);
         }
 
